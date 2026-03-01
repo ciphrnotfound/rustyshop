@@ -1,0 +1,2 @@
+fn(Extension<Arc<std::sync::Mutex<StoreInventory>>>) -> impl Future<Output = Json<Vec<Product>>> {view_inventory}
+fn(Extension<Arc<std::sync::Mutex<StoreInventory>>>) -> impl Future<Output = Json<Vec<Product>>> {view_inventory}: Handler<_, _>
